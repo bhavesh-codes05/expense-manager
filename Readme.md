@@ -1,33 +1,42 @@
-Expense Manager
+# Expense Manager
 
-Features
+Expense Manager Web Application built with PHP and MySQL.
 
-• Expense Tracking
+## Features
 
-• Monthly Budget Management
+- Expense Tracking
+- Budget Management
+- EMI Tracking
+- Savings Goals
+- Reports and Analytics
+- Admin Dashboard
 
-• EMI Management
+## Technologies Used
 
-• Savings Goals
+- PHP
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- PHPMailer
 
-• Alerts System
+## Installation
 
-• Charts & Analytics
+1. Clone repository
 
-• Admin Dashboard
+git clone https://github.com/bhavesh-codes05/expense-manager.git
 
-Tech Stack
+2. Import database.sql
 
-PHP
+3. Configure database connection
 
-MySQL
+4. Start Apache and MySQL
 
-HTML
+5. Open browser
 
-CSS
+http://localhost/expense-manager
 
-JavaScript
+## Author
 
-PHPMailer
-
-XAMPP
+Bhavesh Singh
+GitHub: https://github.com/bhavesh-codes05
