@@ -1,0 +1,15 @@
+vendor/
+node_modules/
+
+.env
+
+cache/
+logs/
+
+uploads/
+
+.vscode/
+.idea/
+
+*.log
+*.tmp
